@@ -1,13 +1,13 @@
 {
-  "date": "20261127",
-  "generated_at": "2026-11-28T04:07:54.299826+09:00",
+  "date": "20261130",
+  "generated_at": "2026-12-01T07:50:28.504672+09:00",
   "stage": "buy_signal_18_00_19_00",
   "window": [
     "18:00",
     "19:00"
   ],
   "buy_candidates": [],
-  "market_up": false,
+  "market_up": true,
   "missing_input": false,
   "validation": {
     "name": "E. ★현재★ 기술적 조건 + 과거패턴(5건↑·60%↑) + 시장 20일선 위, 5종목",
@@ -29,16 +29,16 @@
       "win_rate": 0.527,
       "t_stat": 5.17,
       "max_drawdown_pct": -15.95,
-      "annual_return_pct": 86.9
+      "annual_return_pct": 86.3
     },
     "recent": {
-      "trades": 260,
-      "avg_net_pct": 0.65,
+      "trades": 256,
+      "avg_net_pct": 0.659,
       "median_net_pct": 0.158,
       "win_rate": 0.535,
       "t_stat": 2.36,
       "max_drawdown_pct": -7.84,
-      "annual_return_pct": 85.7
+      "annual_return_pct": 85.3
     },
     "cost_stress": {
       "dev": {
@@ -67,14 +67,14 @@
       },
       "recent": {
         "+0.1%": {
-          "avg_net_pct": 0.55,
-          "win_rate": 0.515,
+          "avg_net_pct": 0.559,
+          "win_rate": 0.516,
           "t_stat": 2.02
         },
         "+0.2%": {
-          "avg_net_pct": 0.45,
-          "win_rate": 0.485,
-          "t_stat": 1.67
+          "avg_net_pct": 0.459,
+          "win_rate": 0.484,
+          "t_stat": 1.69
         }
       }
     },
@@ -85,13 +85,13 @@
       ],
       "test": [
         "20230102",
-        "20261118"
+        "20261125"
       ],
       "recent": [
-        "20251113",
-        "20261118"
+        "20251120",
+        "20261125"
       ]
     }
   },
-  "note": "시장지수가 20일 이동평균 아래입니다. 과거 11년간 이런 날은 이 전략의 기대수익이 0 근처였고 손실폭이 컸으므로 오늘은 매수하지 않습니다."
+  "note": "오늘은 검증된 조건을 통과한 종목이 없습니다. 전략상 매수하지 않는 날입니다."
 }
