@@ -1,0 +1,97 @@
+{
+  "date": "20261202",
+  "generated_at": "2026-12-02T16:10:29.698022+09:00",
+  "stage": "buy_signal_18_00_19_00",
+  "window": [
+    "18:00",
+    "19:00"
+  ],
+  "buy_candidates": [],
+  "market_up": true,
+  "missing_input": false,
+  "validation": {
+    "name": "E. ★현재★ 기술적 조건 + 과거패턴(5건↑·60%↑) + 시장 20일선 위, 5종목",
+    "edge_confirmed": true,
+    "recent_warning": false,
+    "is": {
+      "trades": 3260,
+      "avg_net_pct": 0.211,
+      "median_net_pct": 0.048,
+      "win_rate": 0.522,
+      "t_stat": 4.81,
+      "max_drawdown_pct": -9.97,
+      "annual_return_pct": 40.5
+    },
+    "oos": {
+      "trades": 1298,
+      "avg_net_pct": 0.477,
+      "median_net_pct": 0.107,
+      "win_rate": 0.527,
+      "t_stat": 5.17,
+      "max_drawdown_pct": -15.95,
+      "annual_return_pct": 86.3
+    },
+    "recent": {
+      "trades": 256,
+      "avg_net_pct": 0.659,
+      "median_net_pct": 0.158,
+      "win_rate": 0.535,
+      "t_stat": 2.36,
+      "max_drawdown_pct": -7.84,
+      "annual_return_pct": 85.3
+    },
+    "cost_stress": {
+      "dev": {
+        "+0.1%": {
+          "avg_net_pct": 0.111,
+          "win_rate": 0.475,
+          "t_stat": 2.89
+        },
+        "+0.2%": {
+          "avg_net_pct": 0.011,
+          "win_rate": 0.44,
+          "t_stat": 0.97
+        }
+      },
+      "test": {
+        "+0.1%": {
+          "avg_net_pct": 0.377,
+          "win_rate": 0.501,
+          "t_stat": 4.15
+        },
+        "+0.2%": {
+          "avg_net_pct": 0.277,
+          "win_rate": 0.468,
+          "t_stat": 3.12
+        }
+      },
+      "recent": {
+        "+0.1%": {
+          "avg_net_pct": 0.559,
+          "win_rate": 0.516,
+          "t_stat": 2.02
+        },
+        "+0.2%": {
+          "avg_net_pct": 0.459,
+          "win_rate": 0.484,
+          "t_stat": 1.69
+        }
+      }
+    },
+    "periods": {
+      "dev": [
+        "20160104",
+        "20221229"
+      ],
+      "test": [
+        "20230102",
+        "20261125"
+      ],
+      "recent": [
+        "20251120",
+        "20261125"
+      ]
+    }
+  },
+  "note": "오늘은 검증된 조건을 통과한 종목이 없습니다. 전략상 매수하지 않는 날입니다."
+}
