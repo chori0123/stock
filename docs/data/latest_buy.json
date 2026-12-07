@@ -1,6 +1,6 @@
 {
-  "date": "20261204",
-  "generated_at": "2026-12-05T03:16:38.763774+09:00",
+  "date": "20261207",
+  "generated_at": "2026-12-08T08:10:29.410236+09:00",
   "stage": "buy_signal_18_00_19_00",
   "window": [
     "18:00",
@@ -23,22 +23,22 @@
       "annual_return_pct": 40.5
     },
     "oos": {
-      "trades": 1298,
-      "avg_net_pct": 0.477,
-      "median_net_pct": 0.107,
+      "trades": 1299,
+      "avg_net_pct": 0.481,
+      "median_net_pct": 0.111,
       "win_rate": 0.527,
-      "t_stat": 5.17,
+      "t_stat": 5.26,
       "max_drawdown_pct": -15.95,
-      "annual_return_pct": 86.3
+      "annual_return_pct": 88.3
     },
     "recent": {
-      "trades": 256,
-      "avg_net_pct": 0.659,
-      "median_net_pct": 0.158,
-      "win_rate": 0.535,
-      "t_stat": 2.36,
+      "trades": 257,
+      "avg_net_pct": 0.678,
+      "median_net_pct": 0.163,
+      "win_rate": 0.537,
+      "t_stat": 2.52,
       "max_drawdown_pct": -7.84,
-      "annual_return_pct": 85.3
+      "annual_return_pct": 95.5
     },
     "cost_stress": {
       "dev": {
@@ -55,26 +55,26 @@
       },
       "test": {
         "+0.1%": {
-          "avg_net_pct": 0.377,
+          "avg_net_pct": 0.381,
           "win_rate": 0.501,
-          "t_stat": 4.15
+          "t_stat": 4.24
         },
         "+0.2%": {
-          "avg_net_pct": 0.277,
+          "avg_net_pct": 0.281,
           "win_rate": 0.468,
-          "t_stat": 3.12
+          "t_stat": 3.22
         }
       },
       "recent": {
         "+0.1%": {
-          "avg_net_pct": 0.559,
-          "win_rate": 0.516,
-          "t_stat": 2.02
+          "avg_net_pct": 0.578,
+          "win_rate": 0.518,
+          "t_stat": 2.19
         },
         "+0.2%": {
-          "avg_net_pct": 0.459,
-          "win_rate": 0.484,
-          "t_stat": 1.69
+          "avg_net_pct": 0.478,
+          "win_rate": 0.486,
+          "t_stat": 1.85
         }
       }
     },
@@ -85,11 +85,11 @@
       ],
       "test": [
         "20230102",
-        "20261125"
+        "20261202"
       ],
       "recent": [
-        "20251120",
-        "20261125"
+        "20251127",
+        "20261202"
       ]
     }
   },
