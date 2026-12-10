@@ -1,0 +1,111 @@
+{
+  "date": "20261209",
+  "generated_at": "2026-12-10T09:18:27.306449+09:00",
+  "stage": "buy_signal_18_00_19_00",
+  "window": [
+    "18:00",
+    "19:00"
+  ],
+  "buy_candidates": [
+    {
+      "티커": "123410",
+      "종목명": "코리아에프티",
+      "정규장종가": 5420.0,
+      "참고매수가": 5420.0,
+      "매수상한가": 5425,
+      "등락률": 4.63,
+      "거래량배수": 14.57,
+      "패턴확인": true,
+      "패턴승률": 0.714,
+      "패턴매칭수": 14,
+      "비고": "NXT 호가가 매수상한가보다 높으면 매수하지 마세요. 실제 호가는 HTS/MTS에서 확인."
+    }
+  ],
+  "market_up": true,
+  "missing_input": false,
+  "validation": {
+    "name": "E. ★현재★ 기술적 조건 + 과거패턴(5건↑·60%↑) + 시장 20일선 위, 5종목",
+    "edge_confirmed": true,
+    "recent_warning": false,
+    "is": {
+      "trades": 3260,
+      "avg_net_pct": 0.211,
+      "median_net_pct": 0.048,
+      "win_rate": 0.522,
+      "t_stat": 4.81,
+      "max_drawdown_pct": -9.97,
+      "annual_return_pct": 40.5
+    },
+    "oos": {
+      "trades": 1299,
+      "avg_net_pct": 0.481,
+      "median_net_pct": 0.111,
+      "win_rate": 0.527,
+      "t_stat": 5.26,
+      "max_drawdown_pct": -15.95,
+      "annual_return_pct": 88.3
+    },
+    "recent": {
+      "trades": 257,
+      "avg_net_pct": 0.678,
+      "median_net_pct": 0.163,
+      "win_rate": 0.537,
+      "t_stat": 2.52,
+      "max_drawdown_pct": -7.84,
+      "annual_return_pct": 95.5
+    },
+    "cost_stress": {
+      "dev": {
+        "+0.1%": {
+          "avg_net_pct": 0.111,
+          "win_rate": 0.475,
+          "t_stat": 2.89
+        },
+        "+0.2%": {
+          "avg_net_pct": 0.011,
+          "win_rate": 0.44,
+          "t_stat": 0.97
+        }
+      },
+      "test": {
+        "+0.1%": {
+          "avg_net_pct": 0.381,
+          "win_rate": 0.501,
+          "t_stat": 4.24
+        },
+        "+0.2%": {
+          "avg_net_pct": 0.281,
+          "win_rate": 0.468,
+          "t_stat": 3.22
+        }
+      },
+      "recent": {
+        "+0.1%": {
+          "avg_net_pct": 0.578,
+          "win_rate": 0.518,
+          "t_stat": 2.19
+        },
+        "+0.2%": {
+          "avg_net_pct": 0.478,
+          "win_rate": 0.486,
+          "t_stat": 1.85
+        }
+      }
+    },
+    "periods": {
+      "dev": [
+        "20160104",
+        "20221229"
+      ],
+      "test": [
+        "20230102",
+        "20261202"
+      ],
+      "recent": [
+        "20251127",
+        "20261202"
+      ]
+    }
+  },
+  "note": "검증된 조건(기술적 조건 + 종목 자체 과거패턴 + 시장 상승추세)을 통과한 종목입니다. NXT 매도호가가 '매수상한가'(종가+0.1%) 이하일 때만 매수하세요. 종목당 비중은 20% 이하로."
+}
