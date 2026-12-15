@@ -1,14 +1,14 @@
 {
-  "date": "20261211",
-  "generated_at": "2026-12-11T11:50:06.942866+09:00",
+  "date": "20261215",
+  "generated_at": "2026-12-15T15:56:53.388944+09:00",
   "stage": "buy_signal_18_00_19_00",
   "window": [
     "18:00",
     "19:00"
   ],
   "buy_candidates": [],
-  "market_up": null,
-  "missing_input": true,
+  "market_up": false,
+  "missing_input": false,
   "validation": {
     "name": "E. ★현재★ 기술적 조건 + 과거패턴(5건↑·60%↑) + 시장 20일선 위, 5종목",
     "edge_confirmed": true,
@@ -23,22 +23,22 @@
       "annual_return_pct": 40.5
     },
     "oos": {
-      "trades": 1299,
-      "avg_net_pct": 0.481,
-      "median_net_pct": 0.111,
-      "win_rate": 0.527,
-      "t_stat": 5.26,
+      "trades": 1304,
+      "avg_net_pct": 0.484,
+      "median_net_pct": 0.115,
+      "win_rate": 0.528,
+      "t_stat": 5.31,
       "max_drawdown_pct": -15.95,
-      "annual_return_pct": 88.3
+      "annual_return_pct": 89.0
     },
     "recent": {
-      "trades": 257,
-      "avg_net_pct": 0.678,
-      "median_net_pct": 0.163,
-      "win_rate": 0.537,
-      "t_stat": 2.52,
+      "trades": 256,
+      "avg_net_pct": 0.7,
+      "median_net_pct": 0.173,
+      "win_rate": 0.543,
+      "t_stat": 2.57,
       "max_drawdown_pct": -7.84,
-      "annual_return_pct": 95.5
+      "annual_return_pct": 98.7
     },
     "cost_stress": {
       "dev": {
@@ -55,26 +55,26 @@
       },
       "test": {
         "+0.1%": {
-          "avg_net_pct": 0.381,
-          "win_rate": 0.501,
-          "t_stat": 4.24
+          "avg_net_pct": 0.384,
+          "win_rate": 0.502,
+          "t_stat": 4.29
         },
         "+0.2%": {
-          "avg_net_pct": 0.281,
-          "win_rate": 0.468,
-          "t_stat": 3.22
+          "avg_net_pct": 0.284,
+          "win_rate": 0.469,
+          "t_stat": 3.26
         }
       },
       "recent": {
         "+0.1%": {
-          "avg_net_pct": 0.578,
-          "win_rate": 0.518,
-          "t_stat": 2.19
+          "avg_net_pct": 0.6,
+          "win_rate": 0.523,
+          "t_stat": 2.24
         },
         "+0.2%": {
-          "avg_net_pct": 0.478,
-          "win_rate": 0.486,
-          "t_stat": 1.85
+          "avg_net_pct": 0.5,
+          "win_rate": 0.492,
+          "t_stat": 1.9
         }
       }
     },
@@ -85,13 +85,13 @@
       ],
       "test": [
         "20230102",
-        "20261202"
+        "20261209"
       ],
       "recent": [
-        "20251127",
-        "20261202"
+        "20251204",
+        "20261209"
       ]
     }
   },
-  "note": "⚠️ 15:30 스크리닝 결과가 없어 매수 신호를 만들지 못했습니다. GitHub Actions 에서 '1) 15:30 종가 스크리닝' 실행 기록을 확인하세요. 오늘은 매수하지 마세요."
+  "note": "시장지수가 20일 이동평균 아래입니다. 과거 11년간 이런 날은 이 전략의 기대수익이 0 근처였고 손실폭이 컸으므로 오늘은 매수하지 않습니다."
 }
